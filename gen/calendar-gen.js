@@ -49,8 +49,6 @@ const LIB = [
  ['ios-post-6-antibiotics','cards','app','The right antibiotic, first time.','SDCEP-aligned prescribing by infection, with penicillin-allergy alternatives. On iPhone.'],
  ['ios-post-7-drug-interactions','cards','app','Drug interactions, flagged.','Warfarin, apixaban, lithium and more — checked against what you’re about to give.'],
  ['ios-post-8-medical-flags','cards','app','Medical history, decoded.','What a patient’s conditions and meds mean for their dental care — at a glance.'],
- ['ios-post-9-offline','cards','app','Every reference works offline.','No signal? No problem. The whole toolkit, wherever you are.'],
- ['ios-post-10-pocket-toolkit','cards','app','Leave the textbook — it’s in your pocket.','BNF-style prescribing, SDCEP guidance and emergency algorithms, one tap from the note.'],
  // 14 statement cards (SQ)
  ['sq-breadth','cards','card','Not just notes — the whole toolkit.','Templates, patient leaflets and chairside tools in one place, built for the UK dental day.'],
  ['sq-speed','cards','card','A routine note in under a minute.','Type the shorthand you think in; Nosht structures it; you review and confirm. Fast, never looser.'],
