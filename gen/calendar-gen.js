@@ -2,7 +2,7 @@
 const fs = require('fs'); const path = require('path');
 const OUT = path.join(__dirname, '..');
 const REPO = 'https://raw.githubusercontent.com/lordnoori7/nosht-content-2mo/main/media';
-const START = '2026-07-15';           // change this to your desired start date (YYYY-MM-DD)
+const START = '2026-07-17';           // change this to your desired start date (YYYY-MM-DD)
 const DAYS = 60;                       // ~2 months
 const TIMES = ['08:00:00', '17:30:00'];// twice daily
 
